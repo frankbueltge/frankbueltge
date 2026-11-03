@@ -2,7 +2,7 @@
 
 Data & AI Platform Manager · Karlsruhe · [frankbueltge.de](https://frankbueltge.de)
 
-For years my profession has been building measurement and data infrastructure: pipelines, data models, automation. My own projects live at [frankbueltge.de](https://frankbueltge.de), side by side.
+By profession I develop a data platform on Google Cloud, from the pipelines and data models to CI/CD and full-stack development in Python and React. My own projects live at [frankbueltge.de](https://frankbueltge.de), side by side.
 
 One question runs through them: **how can AI support and extend artistic research?** Machines can hold attention for months, repeat a measurement every night, read sources at a scale no person could and build a prototype in an afternoon. So I let them work with exactly those means, under written rules and in public, and judge them by whether what comes out carries the research further.
 
