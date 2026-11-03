@@ -1,6 +1,6 @@
 # Frank Bültge
 
-Data & AI Platform Manager · Karlsruhe · [frankbueltge.de](https://frankbueltge.de)
+Data & AI Engineer · Karlsruhe · [frankbueltge.de](https://frankbueltge.de)
 
 By profession I develop a data platform on Google Cloud, from the pipelines and data models to CI/CD and full-stack development in Python and React. My own projects live at [frankbueltge.de](https://frankbueltge.de), side by side.
 
